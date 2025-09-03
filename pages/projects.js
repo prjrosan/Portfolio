@@ -13,7 +13,8 @@ export default function Projects() {
       description: 'A modern real-time chat application with instant messaging, file sharing, and user presence indicators. Built with Socket.io for seamless real-time communication.',
       image: null,
       category: 'Web Development',
-      tags: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Express']
+      tags: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Express'],
+      liveUrl: 'https://nisha-chat-app.onrender.com'
     },
     {
       slug: 'xx-commerce',
@@ -41,11 +42,12 @@ export default function Projects() {
     },
     {
       slug: 'puzzle-game',
-      title: 'Interactive Puzzle Game',
-      description: 'An engaging puzzle game featuring stunning custom logo designs and beautiful visual elements. Built with smooth animations and intuitive gameplay mechanics.',
+      title: 'PRAJA_ROSAN\'s PUZZLE DROP',
+      description: 'A Tetris-style puzzle game with multiplayer features, daily challenges, and statistics tracking. Features smooth gameplay, power-ups, achievements, and real-time scoring system.',
       image: null,
       category: 'Game Development',
-      tags: ['JavaScript', 'Canvas API', 'Game Logic', 'Animation', 'Logo Design']
+      tags: ['JavaScript', 'Canvas API', 'Game Logic', 'Animation', 'Logo Design'],
+      liveUrl: 'https://prajaroshan01.vercel.app'
     },
 
   ];

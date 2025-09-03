@@ -20,7 +20,7 @@ export default function Home() {
             </div>
 
             <div className="space-y-8">
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-black text-balance">
+              <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-black text-center">
                 <span className="bg-gradient-to-r from-highlight via-warm-ochre to-accent2 bg-clip-text text-transparent tracking-wider name-glow hover:scale-105 transition-all duration-500 cursor-pointer drop-shadow-lg inline-block">
                   PRAJA ROSAN
                 </span>
